@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1764234858 source:d:\sem 3 prak strukdat\tubes\tubes strukdat\main.cpp
+	<iostream>
+	"tubes.h"
+
+1764234843 d:\sem 3 prak strukdat\tubes\tubes strukdat\tubes.h
+	<iostream>
+	<vector>
+	<string>
+
+1764234850 source:d:\sem 3 prak strukdat\tubes\tubes strukdat\tubes.cpp
+	"tubes.h"
+
